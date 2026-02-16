@@ -1,0 +1,6 @@
+Stats for Col 2:
+- Count: 1811
+- Min: 0.000000
+- Max: 0.049990
+- Avg: 0.019892
+- Median(est): 0.017300
